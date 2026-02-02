@@ -63,7 +63,7 @@ export default function CreateCommunityPage() {
           onClick={() => router.back()}
           className="p-2 -ml-2 rounded-full hover:bg-muted transition-colors"
         >
-          <ArrowLeft className="w-5 h-5" />
+          <ArrowLeft className="w-6 h-6" />
         </button>
         <h1 className="text-xl font-bold">Create Community</h1>
       </header>
@@ -71,7 +71,7 @@ export default function CreateCommunityPage() {
       <div className="flex-1 p-4 space-y-6">
         <div className="flex justify-center">
           <div className="w-24 h-24 rounded-full bg-gradient-to-br from-green-500 to-green-600 flex items-center justify-center">
-            <Users className="w-12 h-12 text-white" />
+            <Users className="w-6 h-6 text-white" />
           </div>
         </div>
 
@@ -121,7 +121,7 @@ export default function CreateCommunityPage() {
                     <p className="font-medium">Everyone</p>
                   </div>
                   {whoCanPost === "everyone" && (
-                    <Check className="w-5 h-5 text-green-500" />
+                    <Check className="w-6 h-6 text-green-500" />
                   )}
                 </button>
 
@@ -143,7 +143,7 @@ export default function CreateCommunityPage() {
                     <p className="font-medium">Admin Only</p>
                   </div>
                   {whoCanPost === "admin" && (
-                    <Check className="w-5 h-5 text-green-500" />
+                    <Check className="w-6 h-6 text-green-500" />
                   )}
                 </button>
               </div>
@@ -161,7 +161,7 @@ export default function CreateCommunityPage() {
           >
           {loading ? (
             <>
-              <Loader2 className="w-5 h-5 animate-spin" />
+              <Loader2 className="w-6 h-6 animate-spin" />
               Creating...
             </>
           ) : (

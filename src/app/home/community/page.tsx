@@ -103,7 +103,7 @@ export default function CommunitiesPage() {
       <header className="sticky top-0 z-50 bg-background/80 backdrop-blur-md border-b border-border px-4 py-3 flex items-center justify-between">
         <div className="flex items-center gap-3">
           <button onClick={() => router.back()} className="p-2 -ml-2 rounded-xl hover:bg-muted transition-colors">
-            <ArrowLeft className="w-5 h-5" />
+            <ArrowLeft className="w-6 h-6" />
           </button>
           <h1 className="text-xl font-bold font-syne">Communities</h1>
         </div>
@@ -112,7 +112,7 @@ export default function CommunitiesPage() {
             href="/home/settings/create-community"
             className="p-2 rounded-xl bg-green-500 text-white hover:bg-green-600 transition-colors"
           >
-            <Plus className="w-5 h-5" />
+            <Plus className="w-6 h-6" />
           </Link>
           <button 
             onClick={openMenu}
@@ -151,14 +151,14 @@ export default function CommunitiesPage() {
                     <img src={community.image_url} alt="" className="w-14 h-14 rounded-xl object-cover" />
                   ) : (
                     <div className="w-14 h-14 rounded-xl bg-green-500/10 flex items-center justify-center text-green-600">
-                      <Users className="w-7 h-7" />
+                      <Users className="w-6 h-6" />
                     </div>
                   )}
                   <div className="flex-1 min-w-0">
                     <h3 className="font-bold truncate">{community.name}</h3>
                     <p className="text-xs text-muted-foreground">{community.member_count} members</p>
                   </div>
-                  <ChevronRight className="w-5 h-5 text-muted-foreground group-hover:text-green-600 transition-transform group-hover:translate-x-1" />
+                  <ChevronRight className="w-6 h-6 text-muted-foreground group-hover:text-green-600 transition-transform group-hover:translate-x-1" />
                 </Link>
               ))}
             </div>
@@ -180,7 +180,7 @@ export default function CommunitiesPage() {
                     <img src={community.image_url} alt="" className="w-14 h-14 rounded-xl object-cover" />
                   ) : (
                     <div className="w-14 h-14 rounded-xl bg-muted flex items-center justify-center text-muted-foreground">
-                      <Users className="w-7 h-7" />
+                      <Users className="w-6 h-6" />
                     </div>
                   )}
                   <div className="flex-1 min-w-0">
@@ -188,7 +188,7 @@ export default function CommunitiesPage() {
                     <p className="text-xs text-muted-foreground line-clamp-1">{community.description || "No description"}</p>
                     <p className="text-[10px] text-green-600 font-medium mt-1">{community.member_count} members</p>
                   </div>
-                  <ChevronRight className="w-5 h-5 text-muted-foreground group-hover:text-green-600 transition-transform group-hover:translate-x-1" />
+                  <ChevronRight className="w-6 h-6 text-muted-foreground group-hover:text-green-600 transition-transform group-hover:translate-x-1" />
                 </Link>
               ))}
             </div>

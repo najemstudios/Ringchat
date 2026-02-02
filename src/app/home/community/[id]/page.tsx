@@ -287,7 +287,7 @@ export default function CommunityDetailPage() {
       <header className="sticky top-0 z-50 bg-background/80 backdrop-blur-md border-b border-border px-4 py-3 flex items-center justify-between gap-3">
         <div className="flex items-center gap-3 min-w-0">
           <button onClick={() => router.back()} className="p-2 -ml-2 rounded-xl hover:bg-muted transition-colors">
-            <ArrowLeft className="w-5 h-5" strokeWidth={1.5} />
+            <ArrowLeft className="w-6 h-6" strokeWidth={1.5} />
           </button>
           <div className="flex flex-col min-w-0">
             <h1 className="text-base font-bold font-syne truncate leading-tight">{community.name}</h1>
@@ -327,7 +327,7 @@ export default function CommunityDetailPage() {
               isMember ? "bg-muted text-muted-foreground" : "bg-green-600 text-white shadow-lg shadow-green-600/20"
             }`}
           >
-            {joining ? <Loader2 className="w-4 h-4 animate-spin" /> : isMember ? "Joined" : "Join"}
+            {joining ? <Loader2 className="w-6 h-6 animate-spin" /> : isMember ? "Joined" : "Join"}
           </button>
         </div>
         {community.description && (
@@ -362,7 +362,7 @@ export default function CommunityDetailPage() {
                       onClick={() => {setMediaFile(null); setMediaPreview(null)}}
                       className="absolute top-2 right-2 p-1.5 bg-black/50 text-white rounded-full backdrop-blur-md"
                     >
-                      <X className="w-4 h-4" />
+                      <X className="w-6 h-6" />
                     </button>
                   </div>
                 )}
@@ -374,7 +374,7 @@ export default function CommunityDetailPage() {
                       className="p-2 rounded-xl hover:bg-muted text-green-600 transition-colors"
                       title="Add Media"
                     >
-                      <ImageIcon className="w-5 h-5" />
+                      <ImageIcon className="w-6 h-6" />
                     </button>
                     <input type="file" ref={fileInputRef} onChange={handleMediaSelect} accept="image/*,video/*" className="hidden" />
                   </div>
@@ -383,7 +383,7 @@ export default function CommunityDetailPage() {
                     disabled={isPosting || (!postContent.trim() && !mediaFile)}
                     className="bg-green-600 hover:bg-green-700 disabled:opacity-50 text-white px-6 py-2 rounded-full text-[10px] font-black uppercase tracking-widest transition-all"
                   >
-                    {isPosting ? <Loader2 className="w-4 h-4 animate-spin" /> : "Post"}
+                    {isPosting ? <Loader2 className="w-6 h-6 animate-spin" /> : "Post"}
                   </button>
                 </div>
               </div>
@@ -416,7 +416,7 @@ export default function CommunityDetailPage() {
                   </div>
                 </div>
                 <button className="p-2 text-muted-foreground hover:bg-muted rounded-full">
-                  <MoreVertical className="w-5 h-5" />
+                  <MoreVertical className="w-6 h-6" />
                 </button>
               </div>
 
@@ -450,7 +450,7 @@ export default function CommunityDetailPage() {
                   onClick={() => router.push(`/home/community/${community.id}/post/${post.id}`)}
                   className="flex items-center gap-2 text-muted-foreground hover:text-green-600 transition-all active:scale-90"
                 >
-                  <MessageCircle className="w-5 h-5" />
+                  <MessageCircle className="w-6 h-6" />
                   <span className="text-[11px] font-black uppercase tracking-widest">{post.comment_count}</span>
                 </button>
               </div>

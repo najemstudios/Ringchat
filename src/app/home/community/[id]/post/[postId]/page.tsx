@@ -254,7 +254,7 @@ export default function PostDetailPage() {
       <header className="sticky top-0 z-50 bg-background/80 backdrop-blur-md border-b border-border px-4 py-3">
         <div className="flex items-center gap-3">
           <button onClick={() => router.back()} className="p-2 rounded-xl hover:bg-muted transition-colors">
-            <ArrowLeft className="w-5 h-5" />
+            <ArrowLeft className="w-6 h-6" />
           </button>
           <h1 className="text-sm font-bold uppercase tracking-widest">Post</h1>
         </div>
@@ -279,7 +279,7 @@ export default function PostDetailPage() {
               </div>
             </div>
             <button className="p-2 text-muted-foreground hover:bg-muted rounded-full">
-              <MoreVertical className="w-5 h-5" />
+              <MoreVertical className="w-6 h-6" />
             </button>
           </div>
 
@@ -310,7 +310,7 @@ export default function PostDetailPage() {
               <span className="text-[11px] font-black uppercase tracking-widest">{reactionCount}</span>
             </button>
             <div className="flex items-center gap-2 text-muted-foreground">
-              <MessageCircle className="w-5 h-5" />
+              <MessageCircle className="w-6 h-6" />
               <span className="text-[11px] font-black uppercase tracking-widest">{comments.length}</span>
             </div>
           </div>
@@ -344,7 +344,7 @@ export default function PostDetailPage() {
 
           {comments.length === 0 && (
             <div className="py-12 flex flex-col items-center justify-center text-center opacity-30">
-              <MessageCircle className="w-8 h-8 mb-4" />
+              <MessageCircle className="w-6 h-6 mb-4" />
               <p className="text-[10px] font-black uppercase tracking-widest">No comments yet</p>
             </div>
           )}
@@ -398,7 +398,7 @@ export default function PostDetailPage() {
               disabled={isSubmitting || !comment.trim()}
               className="p-2 bg-green-600 text-white rounded-full disabled:opacity-50 active:scale-95 transition-all"
             >
-              {isSubmitting ? <Loader2 className="w-4 h-4 animate-spin" /> : <Send className="w-4 h-4" />}
+              {isSubmitting ? <Loader2 className="w-6 h-6 animate-spin" /> : <Send className="w-6 h-6" />}
             </button>
           </form>
         </div>
