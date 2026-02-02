@@ -51,7 +51,7 @@ export default function CreateCommunityPage() {
         user_id: user.id
       })
 
-    router.push("/home/friends")
+    router.push(`/home/community/${community.id}`)
   }
 
   if (!user) return null
